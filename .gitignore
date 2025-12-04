@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+# Optionally ignore large output data if it's too big (but keep results.csv)
+*.csv
+!results.csv 
+!data/
+!data/results.csv
+
+# Operating System and Environment
+.DS_Store
+venv/
+env/
+.env
